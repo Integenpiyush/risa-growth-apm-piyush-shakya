@@ -1,0 +1,107 @@
+{
+  "profile": {
+    "name": "Piyush Shakya"
+  },
+  "event": "CampusFest 2025",
+  "sourceDate": "2025-04-20",
+  "targets": {
+    "sessions": 24736,
+    "registrations": 2840,
+    "attendees": 2090,
+    "spend": 274000.0,
+    "registrationGoal": 3200,
+    "attendeeGoal": 2200,
+    "budget": 300000
+  },
+  "campaigns": [
+    {
+      "name": "Organic Search",
+      "channel": "organic",
+      "sessions": 1893,
+      "registrations": 290,
+      "attendees": 215,
+      "spend": 14000,
+      "budget": 15328,
+      "targetRegistrations": 327,
+      "status": "Historical"
+    },
+    {
+      "name": "Campus Ambassadors",
+      "channel": "ambassadors",
+      "sessions": 3724,
+      "registrations": 520,
+      "attendees": 390,
+      "spend": 42000,
+      "budget": 45985,
+      "targetRegistrations": 586,
+      "status": "Historical"
+    },
+    {
+      "name": "College Partnerships",
+      "channel": "college_partners",
+      "sessions": 5246,
+      "registrations": 450,
+      "attendees": 385,
+      "spend": 31000,
+      "budget": 33942,
+      "targetRegistrations": 507,
+      "status": "Historical"
+    },
+    {
+      "name": "Paid Social",
+      "channel": "paid_social",
+      "sessions": 5282,
+      "registrations": 680,
+      "attendees": 340,
+      "spend": 93000,
+      "budget": 101825,
+      "targetRegistrations": 766,
+      "status": "Historical"
+    },
+    {
+      "name": "Creator Partners",
+      "channel": "creators",
+      "sessions": 4118,
+      "registrations": 350,
+      "attendees": 175,
+      "spend": 59000,
+      "budget": 64599,
+      "targetRegistrations": 394,
+      "status": "Historical"
+    },
+    {
+      "name": "Student Referrals",
+      "channel": "referrals",
+      "sessions": 2575,
+      "registrations": 350,
+      "attendees": 275,
+      "spend": 19000,
+      "budget": 20803,
+      "targetRegistrations": 394,
+      "status": "Historical"
+    },
+    {
+      "name": "Community Groups",
+      "channel": "community",
+      "sessions": 1898,
+      "registrations": 200,
+      "attendees": 165,
+      "spend": 16000,
+      "budget": 17518,
+      "targetRegistrations": 226,
+      "status": "Historical"
+    },
+    {
+      "name": "Unattributed admissions",
+      "channel": "unattributed",
+      "sessions": 0,
+      "registrations": 0,
+      "attendees": 145,
+      "spend": 0,
+      "budget": 0,
+      "targetRegistrations": 0,
+      "status": "Unattributed"
+    }
+  ],
+  "tasks": []
+}

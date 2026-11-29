@@ -1,0 +1,9 @@
+campaign,sessions,registrations,unique_verified_attendees,marketing_spend_inr,cost_per_registration_inr,cost_per_verified_attendee_inr,attribution_note
+Organic Search,1893,290,215,14000,48.28,65.12,Observed attribution; not causal
+Campus Ambassadors,3724,520,390,42000,80.77,107.69,Observed attribution; not causal
+College Partnerships,5246,450,385,31000,68.89,80.52,Observed attribution; not causal
+Paid Social,5282,680,340,93000,136.76,273.53,Observed attribution; not causal
+Creator Partners,4118,350,175,59000,168.57,337.14,Observed attribution; not causal
+Student Referrals,2575,350,275,19000,54.29,69.09,Observed attribution; not causal
+Community Groups,1898,200,165,16000,80.0,96.97,Observed attribution; not causal
+Unattributed admissions,0,0,145,0,,,No campaign attribution; excluded from campaign efficiency ranking
