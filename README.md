@@ -2,7 +2,7 @@
 
 **Candidate:** Piyush Shakya  
 **Challenge:** Attendee Growth · **Chosen city:** Bengaluru (planning choice)  
-**Package status:** Local, GitHub-ready repository. No GitHub repository or deployment URL has been created.
+**Package status:** Published as a public GitHub repository. No live deployment URL has been created.
 
 ## Deliverables
 
